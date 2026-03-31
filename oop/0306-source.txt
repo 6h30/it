@@ -1,0 +1,23 @@
+#pragma once
+#include "NhanVien.h"
+
+class NhanVienSanXuat : public NhanVien
+{
+private:
+    int soSanPham;  // Số sản phẩm mà nhân viên sản xuất đã làm
+
+public:
+    // Hàm gán số sản phẩm
+    void GanSoSanPham(int s) {
+        soSanPham = s;
+    }
+
+    // Hàm xuất thông tin nhân viên sản xuất
+    void XuatNhanVienSanXuat() {
+        // Gọi hàm xuất thông tin từ lớp cơ sở (nếu có)
+        NhanVien::XuatThongTin(); // Giả sử lớp NhanVien có hàm này
+
+        // Xuất thêm thông tin riêng của nhân viên sản xuất
+        std::cout << "So san pham: " << soSanPham << std::endl;
+    }
+};

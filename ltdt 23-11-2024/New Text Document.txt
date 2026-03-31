@@ -1,0 +1,14 @@
+## Cấu trúc thư mục
+/[manhom]
+├── phancong_[manhom].xlsx
+├── doc
+│   ├── [manhom]_baocao.pdf
+│   └── [manhom]_setup.pdf
+└── source
+    ├── data
+    │   └── graph.txt	
+    ├── program.cs
+    ├── graph.cs
+    └── [manhom]_project.csproj
+
+[manhom].zip  - đại diện nộp

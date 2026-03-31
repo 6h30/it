@@ -1,0 +1,12 @@
+b1: tạo file package.json 
+''' npm init -y ''' 
+(-y : tạo các giá trị mặc định)
+b2: tạo file index.js
+b3: cài đặt những thư viện cần thiết : npm hoặc pnpm
+sử dụng express, thư viện tạo web server 
+định nghĩa template cho view : handlebars
+''' npm install express express-handlebars '''
+
+b4: cài đặt cơ sở dữ liệu : Postgres
+b5: cài đặt thư viện làm việc với CSDL: Sequelize
+b6: tạo cây thư mục làm việc với Sequelize: ''' sequelize init '''
